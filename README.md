@@ -118,26 +118,37 @@ Proyectos prácticos orientados al manejo, procesamiento, transformación y visu
       </p>
     </td>
     <!-- POWER BI -->
-    <td width="25%" valign="top" align="center">
-      <img src="./assets/powerbi.svg" width="100%" alt="Power BI">
-      <h3>Visualización de Datos con Power BI</h3>
-      <p>Dashboard interactivo para visualizar el desempeño de las ventas.</p>
-      <p><sub><strong>COMPETENCIAS APLICADAS</strong></sub><br>
-      Modelado de datos<br>
-      Medidas con DAX<br>
-      Indicadores KPI<br>
-      Visualización de datos<br>
-      Diseño de dashboards</p>
-      <p>
-        <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI">
-        <img src="https://img.shields.io/badge/DAX-1F2937?style=flat-square" alt="DAX">
-      </p>
-      <p>
-        <a href="URL_REPOSITORIO_POWERBI" target="_blank">
-          <img src="https://img.shields.io/badge/VER%20PROYECTO-B8940A?style=for-the-badge" alt="Ver proyecto">
-        </a>
-      </p>
-    </td>
+<td width="25%" valign="top" align="center">
+  <img src="./assets/powerbi.svg" width="100%" alt="Power BI">
+
+  <h3>Análisis de Ventas Amazon Perú</h3>
+
+  <p>
+    Dashboard interactivo desarrollado en Power BI para analizar el comportamiento de las ventas, productos, clientes y distribución geográfica en el mercado peruano.
+  </p>
+
+  <p>
+    <sub><strong>COMPETENCIAS APLICADAS</strong></sub><br>
+    Limpieza y transformación de datos<br>
+    Modelado dimensional<br>
+    Medidas y cálculos con DAX<br>
+    Indicadores KPI<br>
+    Análisis de ventas y clientes<br>
+    Diseño de dashboards
+  </p>
+
+  <p>
+    <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI">
+    <img src="https://img.shields.io/badge/DAX-1F2937?style=flat-square" alt="DAX">
+    <img src="https://img.shields.io/badge/Power%20Query-217346?style=flat-square" alt="Power Query">
+  </p>
+
+  <p>
+    <a href="https://github.com/riveraa7481-create/Amazon-Peru-Sales-Analysis" target="_blank">
+      <img src="https://img.shields.io/badge/VER%20PROYECTO-B8940A?style=for-the-badge" alt="Ver proyecto">
+    </a>
+  </p>
+</td>
   </tr>
 </table>
 
