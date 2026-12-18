@@ -173,14 +173,18 @@ Proyectos prácticos orientados al manejo, procesamiento, transformación y visu
 
 | Certificación | Área |
 |:--|:--|
-| Scrum Fundamentals Certified | Gestión ágil |
-| Power BI | Visualización de datos |
 | SQL Server Fundamentals | Bases de datos |
 | Python | Análisis de datos |
-| Excel | Análisis de datos |
-| Power Automate | Automatización |
-| MS Project | Gestión de proyectos |
-
+| Power BI | Visualización de datos |
+| Análisis de Datos con Excel | UNI |
+| Excel con Macros | UNI |
+| Ciencia de Datos e Introducción a la Seguridad Cibernética | Cisco |
+| Business Intelligence Foundation | CertiProf |
+| ISO 27001 | UNI |
+| Scrum Fundamentals Certified | Gestión ágil |
+| MS Project aplicado a la Gestión de Proyectos | UNI |
+| Business Process Management (BPM) con Bizagi | UNI |
+| Power Automate | UNI |
 ---
 
 ## Contacto
