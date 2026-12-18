@@ -97,7 +97,6 @@ Proyectos prácticos orientados al manejo, procesamiento, transformación y visu
         </a>
       </p>
     </td>
-    <!-- PYTHON -->
     
 <td width="25%" valign="top" align="center">
   <img src="./assets/python.svg" width="100%" alt="Python">
@@ -194,4 +193,3 @@ Proyectos prácticos orientados al manejo, procesamiento, transformación y visu
   <a href="https://www.linkedin.com/in/david-adolfo-rivera-espinoza-406225285/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:riveraa7481@gmail.com"><img src="https://img.shields.io/badge/Email-1F2937?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
- ese tes el códgio, corrige
