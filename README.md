@@ -98,25 +98,38 @@ Proyectos prácticos orientados al manejo, procesamiento, transformación y visu
       </p>
     </td>
     <!-- PYTHON -->
-    <td width="25%" valign="top" align="center">
-      <img src="./assets/python.svg" width="100%" alt="Python">
-      <h3>Procesamiento de Datos con Python</h3>
-      <p>Procesamiento y manipulación de datos mediante Python y Pandas.</p>
-      <p><sub><strong>COMPETENCIAS APLICADAS</strong></sub><br>
-      Limpieza de datos<br>
-      Manipulación de DataFrames<br>
-      Procesamiento con Pandas<br>
-      Análisis exploratorio</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas">
-      </p>
-      <p>
-        <a href="URL_REPOSITORIO_PYTHON" target="_blank">
-          <img src="https://img.shields.io/badge/VER%20PROYECTO-4B8BBE?style=for-the-badge" alt="Ver proyecto">
-        </a>
-      </p>
-    </td>
+    
+<td width="25%" valign="top" align="center">
+  <img src="./assets/python.svg" width="100%" alt="Python">
+
+  <h3>Pipeline ETL e Inteligencia de Mercado</h3>
+
+  <p>Desarrollo de un pipeline ETL para procesar, transformar y analizar datos del mercado de Food Delivery utilizando Python y Databricks.</p>
+
+  <p><sub><strong>COMPETENCIAS APLICADAS</strong></sub><br>
+  Extracción y exploración de datos<br>
+  Limpieza y transformación con Pandas<br>
+  Procesamiento de datos con PySpark<br>
+  Consultas y análisis con SQL<br>
+  Carga y almacenamiento en Unity Catalog<br>
+  Análisis exploratorio y visualización</p>
+
+  <p>
+    <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+    <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas">
+    <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="PySpark">
+    <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks">
+    <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL">
+    <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white" alt="Matplotlib">
+  </p>
+
+  <p>
+    <a href="https://github.com/riveraa7481-create/rivera-proyecto-etl-delivery" target="_blank" rel="noopener noreferrer">
+      <img src="https://img.shields.io/badge/VER%20PROYECTO-4B8BBE?style=for-the-badge" alt="Ver proyecto">
+    </a>
+  </p>
+</td>
+
     <!-- POWER BI -->
 <td width="25%" valign="top" align="center">
   <img src="./assets/powerbi.svg" width="100%" alt="Power BI">
