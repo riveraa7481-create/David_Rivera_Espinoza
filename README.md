@@ -55,7 +55,6 @@ Proyectos prácticos orientados al manejo, procesamiento, transformación y visu
 
 <table>
   <tr>
-    <!-- EXCEL -->
     <td width="25%" valign="top" align="center">
       <img src="./assets/Excel.png" width="100%" alt="Excel">
       <h3>Gestión y Transformación de Datos con Excel</h3>
@@ -76,7 +75,6 @@ Proyectos prácticos orientados al manejo, procesamiento, transformación y visu
         </a>
       </p>
     </td>
-    <!-- SQL -->
     <td width="25%" valign="top" align="center">
       <img src="./assets/sqlserver.svg" width="100%" alt="SQL Server">
       <h3>Consultas y Transformación de Datos con SQL</h3>
@@ -128,8 +126,6 @@ Proyectos prácticos orientados al manejo, procesamiento, transformación y visu
     </a>
   </p>
 </td>
-
-    <!-- POWER BI -->
 <td width="25%" valign="top" align="center">
   <img src="./assets/powerbi.svg" width="100%" alt="Power BI">
 
