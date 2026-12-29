@@ -175,7 +175,7 @@ Proyectos prácticos orientados al manejo, procesamiento, transformación y visu
         <img src="https://img.shields.io/badge/Outlook-0078D4?style=flat-square" alt="Outlook">
       </p>
       <p>
-        <a href="https://github.com/riveraa7481-create/NOMBRE-DE-TU-REPOSITORIO" target="_blank">
+        <a href="https://github.com/riveraa7481-create/Control-Reembolsos-Power-Automate" target="_blank">
           <img src="https://img.shields.io/badge/VER%20PROYECTO-0066FF?style=for-the-badge" alt="Ver proyecto">
         </a>
       </p>
