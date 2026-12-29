@@ -160,7 +160,7 @@ Proyectos prácticos orientados al manejo, procesamiento, transformación y visu
   </tr>
   <tr>
     <td width="25%" valign="top" align="center">
-      <img src="./assets/powerautomate.svg" width="100%" alt="Power Automate">
+      <img src="./assets/powerautomate.png" width="100%" alt="Power Automate">
       <h3>Control de Reembolsos con Power Automate</h3>
       <p>Flujo que agrupa los gastos por persona y fecha, gestiona aprobaciones y envía avisos por correo.</p>
       <p><sub><strong>COMPETENCIAS APLICADAS</strong></sub><br>
