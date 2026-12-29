@@ -158,9 +158,34 @@ Proyectos prácticos orientados al manejo, procesamiento, transformación y visu
   </p>
 </td>
   </tr>
+  <tr>
+    <td width="25%" valign="top" align="center">
+      <img src="./assets/powerautomate.svg" width="100%" alt="Power Automate">
+      <h3>Control de Reembolsos con Power Automate</h3>
+      <p>Flujo que agrupa los gastos por persona y fecha, gestiona aprobaciones y envía avisos por correo.</p>
+      <p><sub><strong>COMPETENCIAS APLICADAS</strong></sub><br>
+      Flujos programados<br>
+      Agrupación y suma de datos<br>
+      Aprobaciones<br>
+      Integración con SharePoint<br>
+      Manejo de errores (Try/Catch)</p>
+      <p>
+        <img src="https://img.shields.io/badge/Power%20Automate-0066FF?style=flat-square&logo=powerautomate&logoColor=white" alt="Power Automate">
+        <img src="https://img.shields.io/badge/SharePoint-03787C?style=flat-square" alt="SharePoint">
+        <img src="https://img.shields.io/badge/Outlook-0078D4?style=flat-square" alt="Outlook">
+      </p>
+      <p>
+        <a href="https://github.com/riveraa7481-create/NOMBRE-DE-TU-REPOSITORIO" target="_blank">
+          <img src="https://img.shields.io/badge/VER%20PROYECTO-0066FF?style=for-the-badge" alt="Ver proyecto">
+        </a>
+      </p>
+    </td>
+    <td colspan="3"></td>
+  </tr>
 </table>
 
 ---
+
 
 
 ## Formación
